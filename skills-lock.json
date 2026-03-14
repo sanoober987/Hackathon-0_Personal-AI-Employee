@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "skills": {
+    "browsing-with-playwright": {
+      "source": "bilalmk/todo_correct",
+      "sourceType": "github",
+      "computedHash": "f73daf75e38650c202e61f652a26578db157f8423e8bcf283bcd93b441641461"
+    },
+    "vault-operations": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill"
+    },
+    "gmail-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill",
+      "credentials": "crendentials.json"
+    },
+    "whatsapp-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill"
+    },
+    "linkedin-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill"
+    },
+    "linkedin-mcp": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill"
+    },
+    "email-mcp": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill"
+    },
+    "approval-workflow": {
+      "source": "local",
+      "sourceType": "local",
+      "computedHash": "local_skill"
+    }
+  }
+}

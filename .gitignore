@@ -1,0 +1,250 @@
+# =============================================================================
+# AI Employee FTE - Git Ignore Configuration
+# SECURITY: Never commit credentials, tokens, or sensitive data
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# CREDENTIALS & SECRETS (CRITICAL - NEVER COMMIT)
+# -----------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+credentials.json
+credentials/
+token.json
+*.token
+secrets/
+.secrets
+
+# OAuth tokens
+oauth-*.json
+*oauth_token*
+
+# -----------------------------------------------------------------------------
+# PYTHON
+# -----------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# -----------------------------------------------------------------------------
+# NODE.JS
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# -----------------------------------------------------------------------------
+# OBSIDIAN VAULT - SENSITIVE DATA
+# -----------------------------------------------------------------------------
+# Never commit these sensitive vault files
+AI_Employee_Vault/Inbox/*
+AI_Employee_Vault/Needs_Action/*
+AI_Employee_Vault/Done/*
+AI_Employee_Vault/Plans/*
+AI_Employee_Vault/Pending_Approval/*
+AI_Employee_Vault/Approved/*
+AI_Employee_Vault/Rejected/*
+AI_Employee_Vault/In_Progress/*
+AI_Employee_Vault/Accounting/*
+AI_Employee_Vault/Briefings/*
+
+# Keep vault structure but not content
+!AI_Employee_Vault/.gitkeep
+!AI_Employee_Vault/Dashboard.md
+!AI_Employee_Vault/Company_Handbook.md
+!AI_Employee_Vault/Business_Goals.md
+
+# Obsidian specific
+AI_Employee_Vault/.obsidian/workspace
+AI_Employee_Vault/.obsidian/workspace.json
+AI_Employee_Vault/.obsidian/app.json
+AI_Employee_Vault/.obsidian/appearance.json
+AI_Employee_Vault/.obsidian/core-plugins.json
+AI_Employee_Vault/.obsidian/graph.json
+AI_Employee_Vault/.obsidian/hotkeys.json
+
+# -----------------------------------------------------------------------------
+# BROWSER SESSIONS (Watcher State)
+# -----------------------------------------------------------------------------
+*_session/
+whatsapp_session/
+linkedin_session/
+facebook_session/
+instagram_session/
+twitter_session/
+chrome_profile/
+*.session
+session_storage/
+
+# Playwright
+playwright-artifacts/
+playwright-report/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# -----------------------------------------------------------------------------
+# LOGS
+# -----------------------------------------------------------------------------
+logs/
+*.log
+audit_logs/
+logs/audit/
+
+# -----------------------------------------------------------------------------
+# ODOO
+# -----------------------------------------------------------------------------
+odoo/config/*.cfg
+odoo/addons/
+odoo/web-data/
+*.pid
+
+# -----------------------------------------------------------------------------
+# DOCKER
+# -----------------------------------------------------------------------------
+.docker/
+docker-compose.override.yml
+
+# -----------------------------------------------------------------------------
+# IDE & EDITORS
+# -----------------------------------------------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# PyCharm
+.project
+.pydevproject
+.settings/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.*.elc
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# -----------------------------------------------------------------------------
+# TEMPORARY FILES
+# -----------------------------------------------------------------------------
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+.cache/
+
+# -----------------------------------------------------------------------------
+# QWEN CODE
+# -----------------------------------------------------------------------------
+.qwen/state/
+.qwen/cache/
+
+# -----------------------------------------------------------------------------
+# MCP SERVERS
+# -----------------------------------------------------------------------------
+mcp-state/
+*.mcp-state
+
+# -----------------------------------------------------------------------------
+# SCHEDULER
+# -----------------------------------------------------------------------------
+scheduler/tasks/*.xml
+scheduler/state.json
+
+# -----------------------------------------------------------------------------
+# META AUTOMATION
+# -----------------------------------------------------------------------------
+meta-automation/.env
+meta-automation/data/
+meta-automation/logs/
+
+# -----------------------------------------------------------------------------
+# FACEBOOK DOCKER
+# -----------------------------------------------------------------------------
+facebook/.env
+facebook/data/
+
+# -----------------------------------------------------------------------------
+# RELEASE ARCHIVES
+# -----------------------------------------------------------------------------
+*.zip
+*.tar.gz
+*.rar

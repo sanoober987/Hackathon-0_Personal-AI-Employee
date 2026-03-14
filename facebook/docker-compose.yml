@@ -1,0 +1,35 @@
+services:
+  facebook-watcher:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    container_name: ai_employee_facebook_watcher
+    env_file:
+      - ../.env
+    volumes:
+      - ../AI_Employee_Vault:/app/AI_Employee_Vault
+      - ../logs:/app/logs
+    restart: unless-stopped
+    networks:
+      - fte_network
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    container_name: ai_employee_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    restart: unless-stopped
+    networks:
+      - fte_network
+
+volumes:
+  redis-data:
+    driver: local
+
+networks:
+  fte_network:
+    driver: bridge

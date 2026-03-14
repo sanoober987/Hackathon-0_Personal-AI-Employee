@@ -1,0 +1,41 @@
+[Unit]
+Description=AI Employee FTE - Watchdog Process Manager
+Documentation=https://github.com/your-repo/Personal-Employee-FTE
+After=network.target docker.service
+Requires=docker.service
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/Personal-Employee-FTE
+
+# Load environment variables
+EnvironmentFile=/home/ubuntu/Personal-Employee-FTE/.env
+
+# Main process
+ExecStart=/usr/bin/python3 -m orchestrator.watchdog /home/ubuntu/Personal-Employee-FTE/AI_Employee_Vault --daemon
+ExecReload=/bin/kill -HUP $MAINPID
+
+# Restart policy
+Restart=always
+RestartSec=10
+
+# Resource limits
+LimitNOFILE=65535
+Nice=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ai-employee
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/ubuntu/Personal-Employee-FTE/logs
+ReadWritePaths=/home/ubuntu/Personal-Employee-FTE/AI_Employee_Vault
+
+[Install]
+WantedBy=multi-user.target

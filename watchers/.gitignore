@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Session data
+linkedin_session/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials (keep token.json but ignore others)
+crendentials.json
+*.credentials
+
+# Test files
+test_*.py
+verify_*.py
+*_test.py
+
+# Temporary markdown
+*_COMPLETE.md
+*_SETUP.md
+*_README.md

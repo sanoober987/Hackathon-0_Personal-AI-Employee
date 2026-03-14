@@ -1,0 +1,42 @@
+services:
+  odoo:
+    image: odoo:18.0
+    container_name: ai_employee_odoo
+    depends_on:
+      - postgres
+    ports:
+      - "8069:8069"
+    volumes:
+      - odoo-web-data:/var/lib/odoo
+      - ./odoo/config:/etc/odoo
+      - ./odoo/addons:/mnt/extra-addons
+    environment:
+      - HOST=postgres
+      - USER=odoo
+      - PASSWORD=odoo_secret_password_2026
+    restart: unless-stopped
+    networks:
+      - odoo_network
+
+  postgres:
+    image: postgres:15
+    container_name: ai_employee_odoo_db
+    environment:
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo_secret_password_2026
+      - POSTGRES_DB=postgres
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - odoo_network
+
+volumes:
+  odoo-web-data:
+    driver: local
+  postgres-data:
+    driver: local
+
+networks:
+  odoo_network:
+    driver: bridge

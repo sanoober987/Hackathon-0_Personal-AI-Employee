@@ -1,0 +1,19 @@
+# Facebook Graph API
+facebook-business==19.0.0
+requests==2.31.0
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Logging and utilities
+python-json-logger==2.0.7
+
+# Redis for message queuing
+redis==5.0.1
+
+# Scheduling
+schedule==1.2.0
+
+# Markdown file generation
+frontmatter==1.0.0
+PyYAML==6.0.1

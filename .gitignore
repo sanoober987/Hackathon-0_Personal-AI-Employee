@@ -248,3 +248,6 @@ facebook/data/
 *.zip
 *.tar.gz
 *.rar
+""  
+"# MCP Configuration (contains secret references)"  
+"mcp-config.json"  
